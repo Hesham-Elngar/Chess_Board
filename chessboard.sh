@@ -2,10 +2,6 @@
 
 # Function to get board size
 size_of_board() {
-    echo "╔══════════════════════════════════════╗"
-    echo "║        Chess Board Generator         ║"
-    echo "╚══════════════════════════════════════╝"
-    echo ""
     read -p "Enter the size of the chess board (square): " size
 
     # Validate input
